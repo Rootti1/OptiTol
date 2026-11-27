@@ -1,6 +1,6 @@
 {
-  "name": "Расчеты OptoTech",
-  "short_name": "Расчеты",
+  "name": "OptiTol",
+  "short_name": "OptiTol",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
